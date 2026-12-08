@@ -2,11 +2,11 @@
 
 This data science pipeline runs **completely free** every single day via GitHub Actions. It ingests local city climate measurements, tracks moving baselines, and flags statistical temperature anomalies.
 
-### 🕒 Last Pipeline Run: `2026-12-07 PHT`
+### 🕒 Last Pipeline Run: `2026-12-08 PHT`
 
 | Philippine City | Today's Calculated Mean Temp | Anomaly Flag |
 | :--- | :---: | :---: |
-| Manila | 29.55°C | ✅ Normal |
+| Manila | 29.9°C | ✅ Normal |
 | Cebu City | 27.9°C | ✅ Normal |
-| Davao City | 27.25°C | ✅ Normal |
-| Baguio | 17.7°C | 🚨 **YES (Outlier)** |
+| Davao City | 26.5°C | ✅ Normal |
+| Baguio | 18.3°C | ✅ Normal |
