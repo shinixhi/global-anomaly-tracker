@@ -662,3 +662,7 @@ date,city,avg_temp,is_anomaly
 2026-12-31,Cebu City,28.1,False
 2026-12-31,Davao City,25.6,True
 2026-12-31,Baguio,18.2,False
+2027-01-01,Manila,28.7,False
+2027-01-01,Cebu City,27.8,False
+2027-01-01,Davao City,26.7,False
+2027-01-01,Baguio,17.8,False
